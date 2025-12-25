@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Real-Time Task Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="navbar">
+            <div class="logo">TaskFlow</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#app-section">Launch App</a>
+                <a href="#features">Features</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Manage Tasks in <span class="highlight">Real-Time</span></h1>
+                <p>Boost productivity and track progress instantly with our professional task management interface.</p>
+                <a href="#app-section" class="btn">Get Started</a>
+            </div>
+            </div>
+    </section>
+
+    <section id="app-section" class="app-container">
+        <div class="section-title">
+            <h2>Your Dashboard</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="task-card">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="What needs to be done?">
+                <button id="addTaskBtn" class="btn-primary">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div class="task-footer">
+                <span id="taskCount">0 tasks total</span>
+                <button id="clearAllBtn" class="btn-text">Clear All</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="section-title">
+            <h2>Powerful Features</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">⚡</div>
+                <h3>Real-Time Updates</h3>
+                <p>Immediate DOM manipulation for a seamless experience.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🎨</div>
+                <h3>Clean UI</h3>
+                <p>Minimalist design focused on user productivity.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">📱</div>
+                <h3>Fully Responsive</h3>
+                <p>Optimized for desktops, tablets, and smartphones.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 TaskFlow | Internship Portfolio Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
